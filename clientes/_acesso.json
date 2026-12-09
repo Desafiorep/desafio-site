@@ -43,5 +43,15 @@
   "iter": 100000,
   "salt": "adf06e668dccd9e524982234ca51b4fe",
   "hash": "2d9b6d601a916debf193455a92f2750a230a6b0b58be7d71e38c4286c8b20003"
+ },
+ "salla": {
+  "iter": 100000,
+  "salt": "81650d4273f3870b9f3ab7ed79f3c024",
+  "hash": "ce5b063ca4e6214f20220352fb6de2334946d8bad3ed252b5c65d545ade9ec9b"
+ },
+ "daher": {
+  "iter": 100000,
+  "salt": "84be92ac067d9babc122ef7461ac207e",
+  "hash": "cac9167ae585c664900e5895a05bd13b3a6955e6eca747e7e9feda9adcff5324"
  }
 }
